@@ -23,3 +23,6 @@ What are the limitations for VPC it seems like it can provide a lot, but where d
 ## Resources:
 
 https://smallbusinesstechnicalsupport.com/blog/virtual-private-cloud-vs-traditional-network-infrastructure/#:~:text=Both%20traditional%20network%20infrastructure%20and,private%20subnets%20with%20restricted%20access.
+
+https://www.cloudflare.com/learning/cloud/what-is-a-virtual-private-cloud/
+
